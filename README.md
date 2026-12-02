@@ -1,6 +1,6 @@
 # akhilrpakala.github.io
 
-<img src="./Akhil.heic" alt="Akhil Pakala" width="180" />
+<img src="./Akhil.jpg" alt="Akhil Pakala" width="180" />
 
 I am a hardware engineer and researcher interested in computer architecture, energy-efficient computing, and hardware–software co-design. I currently work at Apple Hardware team, focusing on memory design and microarchitectural optimizations for high-performance processors.
 

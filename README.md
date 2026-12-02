@@ -1,2 +1,6 @@
 # akhilrpakala.github.io
-Hi all! I am Akhil, i am interested in quite a lot of things, and that changes. Now, i am doing circuits (yes i can tapeout chips from scratch). 
+I am a hardware engineer and researcher interested in computer architecture, energy-efficient computing, and hardware–software co-design. I currently work at Apple as a Digital Circuit Design Engineer, focusing on memory circuits and microarchitectural optimizations for high-performance processors.
+
+I received my M.S. in Electrical and Computer Engineering from Rice University and my dual degree in Electrical Engineering from IIT Madras. My research has focused on processing-in-memory architectures, domain-specific accelerators, and algorithm–architecture–circuit co-design, with applications in machine learning, cryptography, and speech recognition.
+
+My broader research interests lie in understanding the interactions between workloads, algorithms, computer architectures, and underlying hardware to develop high-performance and energy-efficient computing systems.

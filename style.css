@@ -42,3 +42,18 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
   .role { font-size: 17px; }
   .interests { font-size: 14px; }
 }
+
+.scholar { margin-left: 16px; }
+.projects { padding: 48px 0; }
+.projects section { margin-top: 40px; }
+.paper { display: grid; grid-template-columns: 150px minmax(0,1fr); gap: 28px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.paper-preview { background: white; border: 1px solid var(--line); border-radius: 4px; aspect-ratio: 3/4; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; color: var(--heading); }
+.paper-preview span,.paper-preview small { font-size: 10px; color: var(--muted); }
+.paper-preview strong { font-size: 20px; }
+.paper h3 { font-size: 17px; line-height: 1.45; margin: 0 0 8px; color: var(--heading); }
+.paper p { margin: 6px 0; }
+.authors,.venue,.paper a { font-size: 13px; color: var(--muted); }
+.paper a { color: var(--link); }
+nav { flex-wrap: wrap; justify-content: flex-end; }
+nav [aria-current] { text-decoration: underline; text-underline-offset: 4px; }
+@media(max-width:560px){ .nav { align-items: flex-start; } nav { gap: 8px 14px; } .paper { grid-template-columns: 95px minmax(0,1fr); gap: 14px; } .paper-preview { padding: 8px; } .paper-preview strong { font-size: 14px; } .paper-preview small { font-size: 9px; } .projects { padding: 32px 0; } }
